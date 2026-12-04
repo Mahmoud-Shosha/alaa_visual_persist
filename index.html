@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1f2a52">
+  <title>علاج صعوبة فهم جهاز المناعة باستخدام الخرائط البصرية</title>
+  <meta name="description" content="مشروع تعليمي يبسّط جهاز المناعة عبر خرائط ذهنية تفاعلية وخريطة تدفق ونشاطات تقويم ذاتي.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Icon sprite is injected here by js/icons.js -->
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand"><svg class="ico brand-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-shield"/></svg> خرائط المناعة</a>
+      <button class="nav-toggle" aria-label="القائمة" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#why">لماذا الخرائط؟</a>
+        <a href="#castle">خطوط الدفاع</a>
+        <a href="#mindmap-section">الخريطة الذهنية</a>
+        <a href="#cells">أبطال المناعة</a>
+        <a href="#flow">خريطة التدفق</a>
+        <a href="#compare">المقارنة</a>
+        <a href="#sort">نشاط التصنيف</a>
+        <a href="#quiz">اختبر نفسك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-deco" aria-hidden="true">
+        <svg class="ico d1" viewBox="0 0 64 64"><use href="#i-virus"/></svg>
+        <svg class="ico d2" viewBox="0 0 64 64"><use href="#i-bacteria"/></svg>
+        <svg class="ico d3" viewBox="0 0 64 64"><use href="#i-antibody"/></svg>
+        <svg class="ico d4" viewBox="0 0 64 64"><use href="#i-neutrophil"/></svg>
+        <svg class="ico d5" viewBox="0 0 64 64"><use href="#i-virus"/></svg>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="eyebrow">🎓 مشروع تعليمي</span>
+          <h1>علاج صعوبة فهم <span class="hl">جهاز المناعة</span> باستخدام الخرائط البصرية</h1>
+          <p>
+            المصطلحات الكثيرة وتسلسل الأحداث المعقّد يجعلان جهاز المناعة من أصعب موضوعات الأحياء.
+            في هذا المشروع نحوّل المعلومة المجرّدة إلى <strong>خرائط ملوّنة ورسوم مترابطة</strong> يمكنك استكشافها خطوة بخطوة.
+          </p>
+          <ul class="hero-stats">
+            <li><b>4</b> فروع رئيسة</li>
+            <li><b>18</b> مفهوماً</li>
+            <li><b>9</b> خلايا مناعية</li>
+            <li><b>8</b> مراحل للاستجابة</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="#castle" class="btn btn-primary">ابدأ الاستكشاف</a>
+            <a href="#quiz" class="btn btn-ghost">اختبر نفسك</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 360 360" class="hero-svg">
+            <circle cx="180" cy="180" r="120" class="hero-ring"/>
+            <circle cx="180" cy="180" r="150" class="hero-ring hero-ring-2"/>
+            <circle cx="180" cy="180" r="70" fill="#fff" class="hero-core"/>
+            <use href="#i-shield" x="130" y="130" width="100" height="100"/>
+
+            <g class="hb hb1"><circle cx="180" cy="60" r="34" stroke="#e8590c"/><use href="#i-castle" x="157" y="37" width="46" height="46"/><text x="180" y="112" fill="#e8590c">فطرية</text></g>
+            <g class="hb hb2"><circle cx="300" cy="180" r="34" stroke="#1c7ed6"/><use href="#i-target" x="277" y="157" width="46" height="46"/><text x="300" y="232" fill="#1c7ed6">مكتسبة</text></g>
+            <g class="hb hb3"><circle cx="180" cy="300" r="34" stroke="#2b8a3e"/><use href="#i-lymphnode" x="157" y="277" width="46" height="46"/><text x="180" y="356" fill="#2b8a3e">الأعضاء</text></g>
+            <g class="hb hb4"><circle cx="60" cy="180" r="34" stroke="#7048e8"/><use href="#i-syringe" x="37" y="157" width="46" height="46"/><text x="60" y="232" fill="#7048e8">تطبيقات</text></g>
+
+            <use href="#i-virus" x="8" y="10" width="46" height="46" class="float f1"/>
+            <use href="#i-bacteria" x="300" y="300" width="50" height="50" class="float f2"/>
+            <use href="#i-virus" x="310" y="24" width="30" height="30" class="float f3"/>
+            <use href="#i-bacteria" x="14" y="300" width="36" height="36" class="float f1"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section id="why" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-bulb"/></svg></span>
+          <h2 class="section-title">لماذا الخرائط البصرية؟</h2>
+          <p class="section-lead">نربط كل صعوبة شائعة بأداة بصرية تعالجها.</p>
+        </div>
+        <div class="cards-3">
+          <article class="card card-amber">
+            <div class="card-icon"><svg class="ico" viewBox="0 0 64 64"><use href="#i-puzzle"/></svg></div>
+            <h3>مصطلحات كثيرة ومتشابهة</h3>
+            <p class="problem"><span class="pill pill-no">المشكلة</span> أسماء الخلايا والجزيئات تختلط على المتعلم.</p>
+            <p class="solution"><span class="pill pill-ok">الحل</span> <strong>خريطة ذهنية</strong> تجمع كل مصطلح تحت فرعه بلون ورمز ثابتين.</p>
+          </article>
+          <article class="card card-blue">
+            <div class="card-icon"><svg class="ico" viewBox="0 0 64 64"><use href="#i-cycle"/></svg></div>
+            <h3>تسلسل أحداث معقّد</h3>
+            <p class="problem"><span class="pill pill-no">المشكلة</span> صعوبة تذكّر ترتيب مراحل الاستجابة المناعية.</p>
+            <p class="solution"><span class="pill pill-ok">الحل</span> <strong>خريطة تدفق</strong> تعرض المراحل بالترتيب مع السبب والنتيجة.</p>
+          </article>
+          <article class="card card-violet">
+            <div class="card-icon"><svg class="ico" viewBox="0 0 64 64"><use href="#i-scale"/></svg></div>
+            <h3>الخلط بين نوعي المناعة</h3>
+            <p class="problem"><span class="pill pill-no">المشكلة</span> عدم التمييز بين المناعة الفطرية والمكتسبة.</p>
+            <p class="solution"><span class="pill pill-ok">الحل</span> <strong>تشبيه القلعة</strong> وجدول مقارنة ونشاط تصنيف تفاعلي.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Castle analogy -->
+    <section id="castle" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-castle"/></svg></span>
+          <h2 class="section-title">الجسم قلعة… وللقلعة ثلاثة خطوط دفاع</h2>
+          <p class="section-lead">مرّر المؤشر أو اضغط على أي حلقة أو بطاقة لترى من يدافع في كل خط.</p>
+        </div>
+
+        <div class="castle-layout">
+          <svg class="castle-svg" viewBox="-40 -40 500 500" role="img" aria-label="رسم يوضح خطوط الدفاع الثلاثة كحلقات حول الجسم">
+            <!-- attack paths -->
+            <g class="attack">
+              <path d="M30 30L95 95"/><path d="M400 20L330 90"/><path d="M405 400L335 335"/><path d="M15 405L85 335"/>
+            </g>
+
+            <g class="ring ring-l1" data-line="l1">
+              <circle cx="210" cy="210" r="200" class="band"/>
+              <circle cx="210" cy="210" r="196" class="bricks"/>
+              <text x="210" y="38" class="ring-label">الخط ١: الأسوار</text>
+              <use href="#i-barrier" x="18" y="190" width="40" height="40"/>
+              <use href="#i-barrier" x="362" y="190" width="40" height="40"/>
+              <use href="#i-barrier" x="190" y="362" width="40" height="40"/>
+            </g>
+            <g class="ring ring-l2" data-line="l2">
+              <circle cx="210" cy="210" r="150" class="band"/>
+              <text x="210" y="88" class="ring-label">الخط ٢: الحرّاس</text>
+              <use href="#i-neutrophil" x="66" y="190" width="40" height="40"/>
+              <use href="#i-macrophage" x="314" y="190" width="40" height="40"/>
+              <use href="#i-phagocyte" x="234" y="300" width="40" height="40"/>
+              <use href="#i-flame" x="146" y="302" width="34" height="34"/>
+              <use href="#i-bacteria" x="104" y="104" width="30" height="30"/>
+            </g>
+            <g class="ring ring-l3" data-line="l3">
+              <circle cx="210" cy="210" r="100" class="band"/>
+              <text x="210" y="138" class="ring-label">الخط ٣: القوات الخاصة</text>
+              <use href="#i-bcell" x="120" y="192" width="36" height="36"/>
+              <use href="#i-killerT" x="264" y="192" width="36" height="36"/>
+              <use href="#i-antibody" x="192" y="262" width="36" height="36"/>
+            </g>
+            <g class="core">
+              <circle cx="210" cy="210" r="50"/>
+              <use href="#i-heart" x="190" y="182" width="40" height="40"/>
+              <text x="210" y="238">الجسم</text>
+            </g>
+
+            <!-- invaders -->
+            <use href="#i-virus" x="-30" y="-30" width="56" height="56" class="float f1"/>
+            <use href="#i-bacteria" x="396" y="-30" width="56" height="56" class="float f2"/>
+            <use href="#i-virus" x="400" y="398" width="50" height="50" class="float f3"/>
+            <use href="#i-bacteria" x="-34" y="400" width="52" height="52" class="float f2"/>
+          </svg>
+
+          <div class="castle-cards" id="castle-cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mind map -->
+    <section id="mindmap-section" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-branch"/></svg></span>
+          <h2 class="section-title">الخريطة الذهنية لجهاز المناعة</h2>
+          <p class="section-lead">اضغط على أي عقدة لقراءة شرحها، واستخدم زر <b>−/+</b> لطيّ الفرع أو فتحه.</p>
+        </div>
+
+        <div class="map-toolbar">
+          <input type="search" id="map-search" placeholder="ابحث عن مصطلح… (مثال: البلعميات)" aria-label="ابحث في الخريطة">
+          <button class="btn btn-small" id="expand-all">فتح الكل</button>
+          <button class="btn btn-small" id="collapse-all">طيّ الكل</button>
+        </div>
+
+        <ul class="legend" id="legend"></ul>
+
+        <div class="map-layout">
+          <div class="mindmap" id="mindmap">
+            <svg class="mindmap-lines" id="mindmap-lines" aria-hidden="true"></svg>
+          </div>
+          <aside class="info-panel" id="info-panel" aria-live="polite">
+            <div class="info-empty">
+              <svg class="ico info-empty-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-branch"/></svg>
+              <p>اختر عقدة من الخريطة لعرض شرحها هنا.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cells gallery -->
+    <section id="cells" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-neutrophil"/></svg></span>
+          <h2 class="section-title">تعرّف على أبطال المناعة</h2>
+          <p class="section-lead">لكل خلية «شخصية» ودور يسهّل تذكّرها. اضغط على البطاقة لقلبها.</p>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="تصفية الخلايا">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">الكل</button>
+          <button class="tab tab-innate" data-filter="innate" role="tab" aria-selected="false">المناعة الفطرية</button>
+          <button class="tab tab-adaptive" data-filter="adaptive" role="tab" aria-selected="false">المناعة المكتسبة</button>
+        </div>
+        <div class="cells-grid" id="cells-grid"></div>
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section id="flow" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-cycle"/></svg></span>
+          <h2 class="section-title">خريطة التدفق: ماذا يحدث عند دخول الميكروب؟</h2>
+          <p class="section-lead">تابع مراحل الاستجابة المناعية بالترتيب، أو اضغط «تشغيل تلقائي».</p>
+        </div>
+
+        <ol class="flow-track" id="flow-track"></ol>
+        <ul class="flow-legend" id="flow-legend"></ul>
+
+        <div class="flow-card" id="flow-card" aria-live="polite"></div>
+
+        <div class="flow-controls">
+          <button class="btn btn-small" id="flow-prev">→ السابق</button>
+          <button class="btn btn-small btn-primary" id="flow-play">▶ تشغيل تلقائي</button>
+          <button class="btn btn-small" id="flow-next">التالي ←</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compare -->
+    <section id="compare" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-scale"/></svg></span>
+          <h2 class="section-title">مقارنة: المناعة الفطرية والمكتسبة</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>وجه المقارنة</th>
+                <th class="th-innate"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-castle"/></svg> المناعة الفطرية</th>
+                <th class="th-adaptive"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-target"/></svg> المناعة المكتسبة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>👶 متى توجد؟</td><td>منذ الولادة</td><td>تتكوّن بعد التعرّض للمستضد أو اللقاح</td></tr>
+              <tr><td>⚡ سرعة الاستجابة</td><td>سريعة (دقائق إلى ساعات)</td><td>أبطأ في المرة الأولى (أيام)</td></tr>
+              <tr><td>🎯 التخصص</td><td>غير متخصصة؛ تهاجم أي جسم غريب</td><td>متخصصة؛ تستهدف مستضداً محدداً</td></tr>
+              <tr><td>🧠 الذاكرة</td><td>لا تحتفظ بذاكرة</td><td>تكوّن خلايا ذاكرة تجعل الاستجابة التالية أسرع وأقوى</td></tr>
+              <tr><td>🧩 أمثلة على مكوّناتها</td><td>الجلد، المخاط، البلعميات، الخلايا القاتلة الطبيعية، المتمّمة</td><td>الخلايا البائية، الأجسام المضادة، الخلايا التائية</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="speed-chart" aria-label="رسم يقارن سرعة الاستجابة الأولى والثانية">
+          <h3>لماذا لا نمرض بالعدوى نفسها مرتين غالباً؟</h3>
+          <svg viewBox="0 0 640 260" class="speed-svg" role="img" aria-label="منحنى كمية الأجسام المضادة في التعرض الأول والثاني">
+            <line x1="40" y1="220" x2="620" y2="220" class="axis"/>
+            <line x1="600" y1="20" x2="600" y2="220" class="axis"/>
+            <text x="320" y="250" class="axis-label">الزمن (أيام) ←</text>
+            <text transform="translate(622 120) rotate(90)" class="axis-label">كمية الأجسام المضادة</text>
+            <path d="M560 220 C520 220 500 200 470 170 C450 150 430 160 400 205 C390 215 370 218 340 219" class="curve curve-1"/>
+            <path d="M300 220 C280 220 270 120 240 50 C220 30 190 40 160 120 C140 170 100 200 60 210" class="curve curve-2"/>
+            <line x1="540" y1="220" x2="540" y2="30" class="marker"/>
+            <line x1="300" y1="220" x2="300" y2="30" class="marker"/>
+            <use href="#i-virus" x="524" y="0" width="32" height="32"/>
+            <use href="#i-virus" x="284" y="0" width="32" height="32"/>
+            <text x="470" y="150" class="curve-label c1">التعرّض الأول: بطيء وضعيف</text>
+            <text x="175" y="26" class="curve-label c2">التعرّض الثاني: سريع وقوي</text>
+            <use href="#i-memory" x="318" y="150" width="44" height="44"/>
+            <text x="340" y="208" class="mem-label">خلايا الذاكرة</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sort activity -->
+    <section id="sort" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-puzzle"/></svg></span>
+          <h2 class="section-title">نشاط: صنّف المكوّن في مكانه</h2>
+          <p class="section-lead">اسحب كل بطاقة إلى الصندوق الصحيح، أو اضغط على البطاقة ثم على الصندوق.</p>
+        </div>
+
+        <div class="sort-pool" id="sort-pool" data-bin="pool"></div>
+
+        <div class="sort-bins">
+          <div class="sort-bin bin-innate" data-bin="innate">
+            <h3><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-castle"/></svg> المناعة الفطرية</h3>
+            <div class="bin-drop"></div>
+          </div>
+          <div class="sort-bin bin-adaptive" data-bin="adaptive">
+            <h3><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-target"/></svg> المناعة المكتسبة</h3>
+            <div class="bin-drop"></div>
+          </div>
+        </div>
+
+        <div class="sort-actions">
+          <button class="btn btn-primary btn-small" id="sort-check">تحقّق من الإجابات</button>
+          <button class="btn btn-small" id="sort-reset">إعادة</button>
+          <span class="sort-result" id="sort-result" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz" class="section section-alt">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-trophy"/></svg></span>
+          <h2 class="section-title">اختبر نفسك</h2>
+        </div>
+        <div class="quiz" id="quiz-box"></div>
+      </div>
+    </section>
+
+    <!-- Tips -->
+    <section id="tips" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge"><svg class="ico" viewBox="0 0 64 64"><use href="#i-palette"/></svg></span>
+          <h2 class="section-title">كيف ترسم خريطتك البصرية بنفسك؟</h2>
+        </div>
+        <ol class="tips">
+          <li><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-shield"/></svg><div><strong>ابدأ من المركز:</strong> اكتب الفكرة الرئيسة في منتصف الصفحة.</div></li>
+          <li><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-branch"/></svg><div><strong>فرّع الأفكار الكبرى:</strong> لكل فرع لون خاص (الفطرية، المكتسبة، الأعضاء…).</div></li>
+          <li><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-tag"/></svg><div><strong>كلمة واحدة لكل عقدة:</strong> اختصر، واترك التفاصيل للشرح.</div></li>
+          <li><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-arrow"/></svg><div><strong>استخدم الأسهم للتسلسل:</strong> السهم يعني «يؤدي إلى»، والخط يعني «جزء من».</div></li>
+          <li><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-palette"/></svg><div><strong>أضف رموزاً ورسوماً:</strong> الصورة تُتذكّر أسرع من النص.</div></li>
+          <li><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-cycle"/></svg><div><strong>راجع وأعد الرسم:</strong> رسم الخريطة من الذاكرة أفضل طريقة للمراجعة.</div></li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-icons" aria-hidden="true">
+        <svg class="ico" viewBox="0 0 64 64"><use href="#i-neutrophil"/></svg>
+        <svg class="ico" viewBox="0 0 64 64"><use href="#i-bcell"/></svg>
+        <svg class="ico" viewBox="0 0 64 64"><use href="#i-shield"/></svg>
+        <svg class="ico" viewBox="0 0 64 64"><use href="#i-killerT"/></svg>
+        <svg class="ico" viewBox="0 0 64 64"><use href="#i-antibody"/></svg>
+      </div>
+      <p>مشروع تعليمي: علاج صعوبة فهم جهاز المناعة باستخدام الخرائط البصرية</p>
+    </div>
+  </footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
